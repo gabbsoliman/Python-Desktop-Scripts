@@ -1,12 +1,6 @@
 # Python Desktop Scripts
 
-A collection of Python scripts for automating and simplifying everyday desktop tasks.
-
----
-
-## Description
-
-**Python Desktop Scripts** is a repository of lightweight, standalone Python utilities designed to run on your desktop. Each script focuses on a single task, so you can use only what you need without installing a large framework.
+A collection of Python scripts for automating and simplifying everyday desktop tasks. This repository features lightweight, standalone Python utilities that run directly on your desktop.  Each script focuses on a specific task, allowing you to use only the tools you need without installing a large framework.
 
 **Highlights**
 
