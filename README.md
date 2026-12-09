@@ -43,3 +43,7 @@ python script_name.py
   python -m venv venv
   source venv/bin/activate    # Windows: venv\Scripts\activate
   ```
+
+## License
+
+This project is licensed under the [MIT License](https://choosealicense.com/licenses/mit/). You may use, copy, modify, publish, distribute, sublicense, and sell copies of the software, provided that the copyright and permission notice are included in copies or substantial portions. The software is provided without warranty.
